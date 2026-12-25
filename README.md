@@ -1,5 +1,7 @@
 # abap-branding
 
+> **Moved.** `zabapdoc_cl_adoc_brand` is part of [abap-business-documents](https://github.com/abap-documents/abap-business-documents) from its 0.7, with the same name and interface. New installations use that repository. This repository stays for its existing tags. If this package is installed, remove it before pulling abap-business-documents 0.7, so that the class belongs to one package only.
+
 Shared corporate design, colors, fonts, logos and reusable document styles for ABAP.
 
 Use `zabapdoc_cl_adoc_brand=>theme( 'Modern' )` to start a profile.
