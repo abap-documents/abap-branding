@@ -5,6 +5,6 @@
 Shared corporate design, colors, fonts, logos and reusable document styles for ABAP.
 
 Use `zabapdoc_cl_adoc_brand=>theme( 'Modern' )` to start a profile.
-Choose Classic, Modern, Industrial, Minimal or Corporate. Validate after editing. Margins are millimeters, type size is in points. Logo bytes are opaque. Decode and verify the image before layout. Map the profile to the available fonts of your renderer. [Edit a design](https://abap-documents.github.io/app-branding-editor/).
+Choose Classic, Modern, Industrial, Minimal or Corporate. The names are case-sensitive, and any other name returns an initial profile. Validate after editing with `valid`: two `#RRGGBB` colors, the font Arial, Georgia or Verdana, 8 to 24 points, a margin of 5 to 40 mm and a logo of at most 250000 bytes. Logo bytes are opaque. Decode and verify the image before layout. Map the profile to the available fonts of your renderer. [Edit a design](https://abap-documents.github.io/app-branding-editor/).
 
 Install the tagged source with abapGit in its own package. Use the paired -702 tag on older systems. Run `npm ci` and `npm test` on Node 22. Checks use synthetic data and transpiled ABAP. Target system activation remains unverified.
